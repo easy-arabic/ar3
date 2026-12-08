@@ -2,12 +2,14 @@
 <html lang="ar" dir="rtl">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AR3 | التَّدْرِيبُ التَّفَاعُلِيُّ</title>
+<title>Easy Arabic Level 3 | Interactive Practice Hub</title>
 <style>
 :root{font-family:Arial,sans-serif;color:#162d3b;background:#edf4f3;color-scheme:light}
 *{box-sizing:border-box}body{margin:0}main,header>div{max-width:990px;margin:auto;padding:clamp(16px,4vw,38px)}
-header{background:#153344;color:white;border-bottom:5px solid #dbbc7f}
-header h1{margin:.3em 0;font-size:clamp(25px,6vw,45px)}header p{margin:0;color:#e2eeef}
+.hub-banner{width:min(calc(100% - 30px),1110px);margin:8px auto 0;padding:clamp(24px,4.3vw,48px);background:#16344e;color:#fff;border-radius:23px}
+.hub-banner .eyebrow{margin:0;color:#d2e5f3;font-size:clamp(10px,1.2vw,13px);font-weight:700;letter-spacing:.10em;text-align:left}
+.hub-banner h1{margin:clamp(14px,2vw,20px) 0 6px;text-align:right;font-size:clamp(25px,4.5vw,48px);line-height:1.4}
+.hub-banner .english{margin:0;text-align:left;color:#fff;font-weight:700;font-size:clamp(22px,4.1vw,45px);line-height:1.2}
 .passage{background:#e8f2ee;padding:14px;border-radius:8px;line-height:1.9}.skill-buttons{display:grid;gap:7px}.skill-buttons button{text-align:start} small,.muted{color:#455e67}details{background:#fff;border:1px solid #bdcccd;border-radius:12px;padding:14px;margin-bottom:20px}
 summary,button{cursor:pointer}summary:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #95610d;outline-offset:3px}
 #cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px}
@@ -20,13 +22,45 @@ button:disabled{cursor:default}#choices{display:grid;gap:8px;margin:16px 0}#choi
 #feedback{line-height:1.65;border-inline-start:4px solid #176357;padding-inline:10px}
 .actions{display:flex;gap:8px;flex-wrap:wrap;margin-block:12px}progress{width:100%;accent-color:#176357}
 footer{margin-top:20px;color:#455e67}[hidden]{display:none!important}
+
+:root{background:#e8eef4;color:#15344e}
+.hub-banner,main{width:min(calc(100% - 32px),1120px);max-width:none;margin-inline:auto}
+main{padding:0;margin-block:16px 35px}
+.hub-banner{margin-top:12px}
+.dashboard-stats,#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.stat,.help,.card{background:#fff;border-radius:16px}
+.stat{padding:16px;direction:ltr}.stat strong{display:block;color:#116762;font-size:25px;margin-bottom:5px}
+.help{padding:18px;margin:16px 0}.help h2{font-size:20px;margin:0}.help p{margin:8px 0 0;line-height:1.6}
+#cards{direction:ltr}.card{display:flex;flex-direction:column;padding:16px;box-shadow:0 2px 6px #17344d0d;border-color:#d3dce5}
+.card-top{display:flex;justify-content:space-between;color:#415d70;font-size:12px;font-weight:bold;margin-bottom:14px;gap:6px}
+.example{background:#16344e;color:white;border-radius:9px;text-align:center;padding:16px 8px;font-size:clamp(20px,2.4vw,30px);line-height:1.55}
+.card h2{margin:14px 0 6px;text-align:right}.card .en-title{font-size:16px;font-weight:bold;margin:0 0 10px}
+.card .lesson-desc{margin:0 0 8px;line-height:1.5;color:#41596d}
+.card .ar-desc{text-align:right}.card details{border:0;padding:8px 0;background:none;margin:4px 0 14px}
+.card summary{font-size:13px}.card summary span{float:right}.card .skill-buttons{margin-top:8px}
+.card .start{width:100%;margin-top:auto;display:flex;gap:7px;align-items:center;justify-content:space-between;background:#116762;text-align:left;font-size:14px}
+.card .best{color:#116762;font-size:12px;margin:2px 0 8px}
+#quiz{border-radius:16px;box-shadow:0 2px 6px #17344d0d}
+@media(max-width:800px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#cards{grid-template-columns:1fr}.dashboard-stats{gap:7px}.stat{padding:9px;font-size:12px}.stat strong{font-size:21px}}
 </style>
-<header><div><p>الْمُسْتَوَى الثَّالِثُ · AR3</p><h1>التَّدْرِيبُ التَّفَاعُلِيُّ</h1><p lang="en" dir="ltr" style="text-align:right">Interactive Practice · 9 lessons · 450 questions</p></div></header>
+<header class="hub-banner">
+<p class="eyebrow" lang="en" dir="ltr">EASY ARABIC / LEVEL 03 / SELF-LEARNING</p>
+<h1>مَرْكَزُ التَّدْرِيبَاتِ التَّفَاعُلِيَّةِ</h1>
+<p class="english" lang="en" dir="ltr">Interactive Practice Hub</p>
+</header>
 <main>
 <section id="home">
-<details><summary>طَرِيقَةُ الِاسْتِخْدَامِ · How to use</summary>
-<p>اخْتَرْ دَرْسًا، ثُمَّ اخْتَرْ مَهَارَةً أَوْ تَدَرَّبْ عَلَى جَمِيعِ الْمَهَارَاتِ. اِقْرَأِ التَّصْحِيحَ بَعْدَ كُلِّ إِجَابَةٍ، ثُمَّ اضْغَطْ «التَّالِي».</p>
-<p lang="en" dir="ltr">Choose a lesson and a skill, or practise all skills. Read the feedback after each answer. Your best scores are saved on this browser when local storage is available. This practice works offline.</p></details>
+<div class="dashboard-stats" dir="ltr" aria-label="Course totals">
+<div class="stat"><strong>9</strong>Lessons <span dir="rtl">دُرُوسٌ</span></div>
+<div class="stat"><strong>450</strong>Questions <span dir="rtl">أَسْئِلَةٌ</span></div>
+<div class="stat"><strong>36</strong>Practice cards <span dir="rtl">بِطَاقَاتُ تَدْرِيبٍ</span></div>
+</div>
+<div class="help">
+<h2>كَيْفَ تَسْتَخْدِمُ الْمَرْكَزَ؟</h2>
+<p>اخْتَرْ دَرْسًا، ثُمَّ افْتَحْ بِطَاقَةَ الْمَهَارَةِ أَوِ ابْدَأْ جَمِيعَ أَسْئِلَةِ الدَّرْسِ.</p>
+<p dir="ltr" lang="en">Choose a lesson, then open a skill card or start all 50 questions. Use All lessons to return to the hub.</p>
+</div>
 <div id="cards"></div>
 </section>
 <section id="quiz" hidden>
@@ -65,6 +99,7 @@ function shuffle(items) {
  }
  return copy;
 }
+const profiles = [["أَنَا · نَحْنُ · هِيَ", "اسْتَعْمِلِ الضَّمَائِرَ فِي التَّعَارُفِ.", "Use pronouns to introduce yourself and others."], ["مَنْ؟ · كَمْ؟", "اسْأَلْ عَنْ أَفْرَادِ الْأُسْرَةِ.", "Ask about family members."], ["هَذَا · هَذِهِ · هَاتَانِ", "أَشِرْ إِلَى الْأَشْيَاءِ فِي الْبَيْتِ.", "Use demonstratives for things at home."], ["أَرْسُمُ · رَسَمْتُ", "صِفْ هِوَايَتَكَ فِي الْحَاضِرِ وَالْمَاضِي.", "Talk about hobbies in the present and past."], ["هُمَا · هَذَانِ · كَيْفَ؟", "رَاجِعْ مَهَارَاتِ الدُّرُوسِ مِنَ الْأَوَّلِ إِلَى الرَّابِعِ.", "Review the skills from Lessons 1–4."], ["خَضْرَاءُ · رُمَّانَةٌ", "صِفِ الْمُنْتَجَاتِ وَاسْأَلْ عَنِ السِّعْرِ.", "Describe products and ask the price."], ["سَمَكٌ وَأَرُزٌّ", "اُطْلُبِ الطَّعَامَ وَارْبِطْ بَيْنَ الْأَصْنَافِ بِالْوَاوِ.", "Order food and connect items with wāw."], ["أَيْنَ؟ · مَتَى؟", "اسْأَلْ عَنِ الْأَلَمِ وَالْمَوْعِدِ.", "Ask about pain and appointments."], ["الْقَوَاعِدُ · الْمُحَادَثَةُ", "رَاجِعْ مَهَارَاتِ الْمُسْتَوَى الثَّالِثِ.", "Review the skills from Level 3."]];
 function showHome(focusLesson) {
  byId('quiz').hidden = true;
  byId('home').hidden = false;
@@ -73,12 +108,14 @@ function showHome(focusLesson) {
   const card = element('article','');
   card.className = 'card';
   const scoreLabel = best[item.n] === undefined ? '' : ' · Best: ' + best[item.n] + ' / ' + item.questions.length;
-  const start = element('button','جَمِيعُ الْأَسْئِلَةِ · All 50');
-  start.style.marginTop = '10px';
+  const start = element('button','');
+  const startAr = element('span','ابْدَأِ التَّدْرِيبَ');
+  startAr.dir = 'rtl';
+  start.append(element('span','Start practice'),startAr);
   start.type = 'button';
   start.id = 'start-' + item.n;
   start.setAttribute('aria-label','الدَّرْسُ ' + item.n + ' — ' + item.ar + ' / ' + item.en);
-  start.className = 'primary';
+  start.className = 'primary start';
   const open = (category) => {
    lesson = item;
    byId('skill').value = category;
@@ -96,8 +133,31 @@ function showHome(focusLesson) {
    button.onclick = () => open(category);
    skills.append(button);
   }
-  card.append(element('small','الدَّرْسُ ' + item.n),element('h2',item.ar),
-   element('p',item.en),element('p',item.questions.length + ' questions' + scoreLabel), skills, start);
+  const top = element('div','');
+  top.className = 'card-top';
+  top.append(element('span','LESSON ' + String(item.n).padStart(2,'0')),element('span',item.questions.length + ' questions'));
+  const [example,arDescription,enDescription] = profiles[item.n-1];
+  const arNode = (tag,text,cls) => {
+   const node = element(tag,text);
+   node.dir = 'rtl';
+   if (cls) node.className = cls;
+   return node;
+  };
+  const enTitle=element('p',item.en);
+  enTitle.className='en-title';
+  const enNode=element('p',enDescription);
+  enNode.className='lesson-desc';
+  const fold=element('details','');
+  const summary=element('summary','Practice cards');
+  summary.append(arNode('span','بِطَاقَاتُ التَّدْرِيبِ'));
+  fold.append(summary,skills);
+  card.append(top,arNode('div',example,'example'),arNode('h2',item.ar),enTitle,arNode('p',arDescription,'lesson-desc ar-desc'),enNode,fold);
+  if (scoreLabel) {
+   const bestLabel=element('p',scoreLabel.slice(3));
+   bestLabel.className='best';
+   card.append(bestLabel);
+  }
+  card.append(start);
   byId('cards').append(card);
  }
  if (focusLesson) byId('start-' + focusLesson).focus();
